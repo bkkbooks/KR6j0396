@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0396/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂超勝三界經說文殊五字真言勝相
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1172.xml
+    old_id: T20n1172
+hash: sha256:d42154044e587dee6285d60a2094091783ccdb8adb64b40bc9e6e25468e89f44

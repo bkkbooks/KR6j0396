@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0396/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0396/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂超勝三界經說文殊五字真言勝相
+  identifiers:
+    krp: KR6j0396
+    cbeta: T20n1172
+    cbeta_old_id: T20n1172
+    authorityid: CA0001624
+    json_key: T1172
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1172.xml
+    old_id: T20n1172
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0396_000-T.yaml, hash: 'sha256:d42154044e587dee6285d60a2094091783ccdb8adb64b40bc9e6e25468e89f44'}
+  - {seq: 1, filename: KR6j0396_001-T.yaml, hash: 'sha256:40e48156a75d03cf5c65e2f94e85b80dabc2b3c831fd45bddda6b936e2615be8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0396_000-T.markers.yaml, hash: 'sha256:770277e570bd2ac5a431614c49521044a0d95ca190d633e9fc41910cc0ac433b'}
+  - {seq: 1, role: markers, filename: assets/KR6j0396_001-T.markers.yaml, hash: 'sha256:06a03fe8685f69a45711428cdabaf1f6697fc2891f13c85ad1d722da8baa0da3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0396_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 909
+  label: '金剛頂超勝三界經說文殊五
+
+    字真言勝相一卷'
+  type: juan
+  level: 1
+hash: sha256:9f90b720f6be4e56d8d27398e7790c735c63c2403d3f7bb349e4754323f7be89
