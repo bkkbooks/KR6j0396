@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0396_000.yaml, hash: 'sha256:d42154044e587dee6285d60a2094091783ccdb8adb64b40bc9e6e25468e89f44'}
-  - {seq: 1, filename: KR6j0396_001.yaml, hash: 'sha256:b5ae12e301d1aff06f0d7cd1fec848ca2f7b3c45db7727f2d233165f51de5a62'}
+  - {seq: 1, filename: KR6j0396_001.yaml, hash: 'sha256:40e48156a75d03cf5c65e2f94e85b80dabc2b3c831fd45bddda6b936e2615be8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0396_001.markers.yaml, hash: 'sha256:0f7ca08cd48626199bbf50724cf1e41328602f4e78c008d005fc731492cb7924'}
+  - {seq: 0, role: markers, filename: assets/KR6j0396_000.markers.yaml, hash: 'sha256:eeb1b9c1b848b320dca2fa1c15486315c2778873d5041a14420955eb349ec20e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0396_001.markers.yaml, hash: 'sha256:5cfa2a6fc44646d41f7500953ef8d344aad48ab3505c2cb536f61bcd93272760'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     字真言勝相一卷'
   type: juan
   level: 1
-hash: sha256:102b1acab04d94044a153d3b4841e58efc4d0179416f4d795392891a03074916
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c467a964a67f3decaa6491be5d791cb51f94035cd292f79a7430c9bf2925ec0a
