@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0396/v1
 canonical_location: https://kanripo.org/bkk/KR6j0396/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛頂超勝三界經說文殊五字真言勝相
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0396_000.yaml, hash: 'sha256:d42154044e587dee6285d60a2094091783ccdb8adb64b40bc9e6e25468e89f44'}
-  - {seq: 1, filename: KR6j0396_001.yaml, hash: 'sha256:40e48156a75d03cf5c65e2f94e85b80dabc2b3c831fd45bddda6b936e2615be8'}
+  - {seq: 1, filename: KR6j0396_001.yaml, hash: 'sha256:0856efcf43118da80b47ad896a59f80e408732838e86cf6ccfd0cc074f9228b8'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0396_000.markers.yaml, hash: 'sha256:eeb1b9c1b848b320dca2fa1c15486315c2778873d5041a14420955eb349ec20e'}
-  - {seq: 1, role: markers, filename: assets/KR6j0396_001.markers.yaml, hash: 'sha256:5cfa2a6fc44646d41f7500953ef8d344aad48ab3505c2cb536f61bcd93272760'}
+  - {seq: 1, role: markers, filename: assets/KR6j0396_001.markers.yaml, hash: 'sha256:4b7a6a245bfb7b524b3f33f61bc23637d49c04b913173a44400eb11cc586b359'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,4 +48,7 @@ table_of_contents:
     字真言勝相一卷'
   type: juan
   level: 1
-hash: sha256:c467a964a67f3decaa6491be5d791cb51f94035cd292f79a7430c9bf2925ec0a
+hash: sha256:9d9ffedbea0e7e39564bb9200a67ddcd979ef7a99e71094a505bf5cecd35674c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
